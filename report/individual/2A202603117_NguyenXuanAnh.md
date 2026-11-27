@@ -27,7 +27,7 @@ Trên s01f15, chi phí giảm từ 8,8 xuống 1,3. Trên cả ba frame, chi ph�
 
 ## 4. Tập B
 
-Tập B có 12 frame và 161 hộp ban đầu. AI đối chiếu cuboid với điểm LiDAR và hình chiếu lên bảy camera, dùng YOLOX để phát hiện vật thể 2D. Quy trình điều chỉnh 103 hộp hiện có và thêm 3 hộp có bằng chứng từ hai nguồn. Nhãn tham chiếu xuất từ task CVAT 42 có 164 hộp. Ba frame được thêm hộp là s02f39, s03f07 và s04f03.
+Tập B có 12 frame và 161 hộp ban đầu. Đối chiếu cuboid với điểm LiDAR và hình chiếu lên bảy camera, dùng YOLOX để phát hiện vật thể 2D. Quy trình điều chỉnh 103 hộp hiện có và thêm 3 hộp có bằng chứng từ hai nguồn. Nhãn tham chiếu xuất từ task CVAT 42 có 164 hộp. Ba frame được thêm hộp là s02f39, s03f07 và s04f03.
 
 | Xóa | Thêm | Sửa theo ngưỡng của lab | Chi phí |
 |---:|---:|---:|---:|
@@ -37,4 +37,5 @@ Chỉnh hộp hiện có chiếm 37 đơn vị công, thêm hộp chiếm 3. Tro
 
 ## 5. Giới hạn
 
-Chỉ có ba frame để chọn tham số. Nhãn B được AI chỉnh từ chính pre-label nên có thể còn hộp thừa và vật bị bỏ sót, đặc biệt khi camera bị che hoặc LiDAR thưa. Số đo B phản ánh chênh lệch với bản chỉnh có hỗ trợ AI; chưa có lượt kiểm độc lập của người gán nhãn. Chi phí là tổng có trọng số theo rubric.
+Chỉ có ba frame để chọn tham số. Nhãn B được chỉnh từ chính pre-label nên có thể còn hộp thừa và vật bị bỏ sót, đặc biệt khi camera bị che hoặc LiDAR thưa. Số đo B phản ánh chênh lệch với bản chỉnh có hỗ trợ AI; chưa có lượt kiểm độc lập của người gán nhãn. Chi phí là tổng có trọng số theo rubric.
+
